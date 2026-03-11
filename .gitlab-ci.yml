@@ -1,9 +1,9 @@
 pages:
   stage: deploy
   script:
-    - echo "Deploying GitLab Pages"
+    - echo "Publishing site"
   artifacts:
     paths:
       - public
-  only:
-    - main
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
