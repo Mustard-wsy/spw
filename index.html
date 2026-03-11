@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>spw语录</title>
+
+	<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+	<div class="container">
+
+		<h1>spw语录</h1>
+		<div class="today">
+
+<div class="today-title">
+今日语录
+</div>
+
+<div id="today-quote"></div>
+<div class="categories">
+
+<button data-cat="all">全部</button>
+<button data-cat="爱情">爱情</button>
+<button data-cat="幽默">幽默</button>
+<button data-cat="哲思">哲思</button>
+<button data-cat="诗意">诗意</button>
+<button data-cat="孤独">孤独</button>
+
+</div>
+
+</div>
+
+		<div class="toolbar">
+
+			<input type="text" id="search" placeholder="搜索语录或关键词" />
+
+			<div class="buttons">
+
+				<button id="randomBtn">
+					🎲 随机语录
+				</button>
+
+				<button id="themeBtn">
+					🌙
+				</button>
+
+			</div>
+
+		</div>
+
+		<div id="quotes-list"></div>
+
+	</div>
+
+	<script src="lib/fuse.min.js"></script>
+	<script src="script.js"></script>
+
+</body>
+
+</html>
